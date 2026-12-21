@@ -1,3 +1,132 @@
+:root {
+  --blue-1: $blue_1;
+  --blue-2: $blue_2;
+  --blue-3: $blue_3;
+  --blue-4: $blue_4;
+  --blue-5: $blue_5;
+  --green-1: $green-1;
+  --green-2: $green-2;
+  --green-3: $green-3;
+  --green-4: $green-4;
+  --green-5: $green-5;
+  --yellow-1: $yellow-1;
+  --yellow-2: $yellow-2;
+  --yellow-3: $yellow-3;
+  --yellow-4: $yellow-4;
+  --yellow-5: $yellow-5;
+  --orange-1: $orange-1;
+  --orange-2: $orange-2;
+  --orange-3: $orange-3;
+  --orange-4: $orange-4;
+  --orange-5: $orange-5;
+  --red-1: $red-1;
+  --red-2: $red-2;
+  --red-3: $red-3;
+  --red-4: $red-4;
+  --red-5: $red-5;
+  --purple-1: $purple-1;
+  --purple-2: $purple-2;
+  --purple-3: $purple-3;
+  --purple-4: $purple-4;
+  --purple-5: $purple-5;
+  --brown-1: $brown-1;
+  --brown-2: $brown-2;
+  --brown-3: $brown-3;
+  --brown-4: $brown-4;
+  --brown-5: $brown-5;
+  --light-1: $light-1;
+  --light-2: $light-2;
+  --light-3: $light-3;
+  --light-4: $light-4;
+  --light-5: $light-5;
+  --dark-1: $dark-1;
+  --dark-2: $dark-2;
+  --dark-3: $dark-3;
+  --dark-4: $dark-4;
+  --dark-5: $dark-5;
+}
+
+@define-color blue_1 #99c1f1;
+@define-color blue_2 #62a0ea;
+@define-color blue_3 #3281EA;
+@define-color blue_4 #1c71d8;
+@define-color blue_5 #1a5fb4;
+@define-color green_1 #8ff0a4;
+@define-color green_2 #57e389;
+@define-color green_3 #33d17a;
+@define-color green_4 #2ec27e;
+@define-color green_5 #26a269;
+@define-color yellow_1 #f9f06b;
+@define-color yellow_2 #f8e45c;
+@define-color yellow_3 #f6d32d;
+@define-color yellow_4 #f5c211;
+@define-color yellow_5 #e5a50a;
+@define-color orange_1 #ffbe6f;
+@define-color orange_2 #ffa348;
+@define-color orange_3 #ff7800;
+@define-color orange_4 #e66100;
+@define-color orange_5 #c64600;
+@define-color red_1 #f66151;
+@define-color red_2 #ed333b;
+@define-color red_3 #e01b24;
+@define-color red_4 #c01c28;
+@define-color red_5 #a51d2d;
+@define-color purple_1 #dc8add;
+@define-color purple_2 #c061cb;
+@define-color purple_3 #9141ac;
+@define-color purple_4 #813d9c;
+@define-color purple_5 #613583;
+@define-color brown_1 #cdab8f;
+@define-color brown_2 #b5835a;
+@define-color brown_3 #986a44;
+@define-color brown_4 #865e3c;
+@define-color brown_5 #63452c;
+@define-color light_1 #ffffff;
+@define-color light_2 #f6f5f4;
+@define-color light_3 #deddda;
+@define-color light_4 #c0bfbc;
+@define-color light_5 #9a9996;
+@define-color dark_1 #77767b;
+@define-color dark_2 #5e5c64;
+@define-color dark_3 #3d3846;
+@define-color dark_4 #241f31;
+@define-color dark_5 #000000;
+/* GTK NAMED COLORS
+   ----------------
+   use responsibly! */
+@define-color accent_bg_color #66BB6A;
+@define-color accent_fg_color white;
+@define-color accent_color #66BB6A;
+@define-color destructive_bg_color #F44336;
+@define-color destructive_fg_color white;
+@define-color destructive_color #F44336;
+@define-color success_bg_color #81C995;
+@define-color success_fg_color rgba(0, 0, 0, 0.87);
+@define-color success_color #81C995;
+@define-color warning_bg_color #FBC02D;
+@define-color warning_fg_color rgba(0, 0, 0, 0.87);
+@define-color warning_color #FBC02D;
+@define-color error_bg_color #F44336;
+@define-color error_fg_color white;
+@define-color error_color #F44336;
+@define-color window_bg_color #212121;
+@define-color window_fg_color white;
+@define-color view_bg_color #2C2C2C;
+@define-color view_fg_color white;
+@define-color headerbar_bg_color #2C2C2C;
+@define-color headerbar_fg_color white;
+@define-color headerbar_border_color rgba(255, 255, 255, 0.12);
+@define-color headerbar_backdrop_color #3C3C3C;
+@define-color headerbar_shade_color rgba(255, 255, 255, 0.12);
+@define-color card_bg_color #2C2C2C;
+@define-color card_fg_color white;
+@define-color card_shade_color rgba(255, 255, 255, 0.12);
+@define-color dialog_bg_color #242424;
+@define-color dialog_fg_color white;
+@define-color popover_bg_color #3C3C3C;
+@define-color popover_fg_color white;
+@define-color shade_color rgba(255, 255, 255, 0.12);
+@define-color scrollbar_outline_color rgba(255, 255, 255, 0.12);
 @keyframes ripple {
   from {
     background-image: radial-gradient(circle farthest-corner at center, alpha(currentColor, 0.1) 30%, transparent 0%);
@@ -92,7 +221,7 @@ rubberband, .content-view rubberband, .content-view columnview.view > rubberband
 .content-view treeview.view > rubberband, .content-view .rubberband, columnview.view > rubberband,
 treeview.view > rubberband, gridview > rubberband, flowbox > rubberband {
   border: 1px solid #66BB6A;
-  background-color: rgba(102, 187, 106, 0.3);
+  background-color: color-mix(in srgb, #66BB6A 30%, transparent);
 }
 
 flowbox > flowboxchild {
@@ -116,11 +245,6 @@ gridview > child {
 
 gridview > child:selected {
   outline-color: alpha(currentColor, 0.06);
-}
-
-gridview > child box {
-  border-spacing: 8px;
-  margin: 12px;
 }
 
 coverflow cover {
@@ -595,33 +719,33 @@ editablelabel > stack > text {
  ***********/
 @keyframes needs-attention {
   from {
-    background-image: radial-gradient(farthest-side, #66BB6A 0%, rgba(102, 187, 106, 0) 0%);
+    background-image: radial-gradient(farthest-side, #66BB6A 0%, transparent 0%);
   }
   to {
-    background-image: radial-gradient(farthest-side, #66BB6A 95%, rgba(102, 187, 106, 0));
+    background-image: radial-gradient(farthest-side, #66BB6A 95%, transparent);
   }
 }
 
-.nautilus-window tabbar tab > button.flat, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable button.sidebar-button,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable button.sidebar-button, infobar.warning > revealer > box button, infobar.warning:backdrop > revealer > box button, popover.background.touch-selection button, popover.background.magnifier button, headerbar.selection-mode button:not(.suggested-action):not(.destructive-action) {
+.nautilus-window tabbar tab > button.flat, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable button.sidebar-button,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable button.sidebar-button, infobar.warning > revealer > box button, infobar.warning:backdrop > revealer > box button, popover.background.touch-selection button, popover.background.magnifier button, headerbar.selection-mode button:not(.suggested-action):not(.destructive-action) {
   color: rgba(255, 255, 255, 0.7);
 }
 
-.nautilus-window tabbar tab > button.flat:focus, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable button.sidebar-button:focus,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable button.sidebar-button:focus, infobar.warning > revealer > box button:focus, popover.background.touch-selection button:focus, popover.background.magnifier button:focus, headerbar.selection-mode button:focus:not(.suggested-action):not(.destructive-action), .nautilus-window tabbar tab > button.flat:hover, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable button.sidebar-button:hover,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable button.sidebar-button:hover, infobar.warning > revealer > box button:hover, popover.background.touch-selection button:hover, popover.background.magnifier button:hover, headerbar.selection-mode button:hover:not(.suggested-action):not(.destructive-action), .nautilus-window tabbar tab > button.flat:active, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable button.sidebar-button:active,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable button.sidebar-button:active, infobar.warning > revealer > box button:active, popover.background.touch-selection button:active, popover.background.magnifier button:active, headerbar.selection-mode button:active:not(.suggested-action):not(.destructive-action), .nautilus-window tabbar tab > button.flat:checked, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable button.sidebar-button:checked,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable button.sidebar-button:checked, infobar.warning > revealer > box button:checked, popover.background.touch-selection button:checked, popover.background.magnifier button:checked, headerbar.selection-mode button:checked:not(.suggested-action):not(.destructive-action) {
+.nautilus-window tabbar tab > button.flat:focus, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable button.sidebar-button:focus,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable button.sidebar-button:focus, infobar.warning > revealer > box button:focus, popover.background.touch-selection button:focus, popover.background.magnifier button:focus, headerbar.selection-mode button:focus:not(.suggested-action):not(.destructive-action), .nautilus-window tabbar tab > button.flat:hover, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable button.sidebar-button:hover,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable button.sidebar-button:hover, infobar.warning > revealer > box button:hover, popover.background.touch-selection button:hover, popover.background.magnifier button:hover, headerbar.selection-mode button:hover:not(.suggested-action):not(.destructive-action), .nautilus-window tabbar tab > button.flat:active, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable button.sidebar-button:active,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable button.sidebar-button:active, infobar.warning > revealer > box button:active, popover.background.touch-selection button:active, popover.background.magnifier button:active, headerbar.selection-mode button:active:not(.suggested-action):not(.destructive-action), .nautilus-window tabbar tab > button.flat:checked, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable button.sidebar-button:checked,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable button.sidebar-button:checked, infobar.warning > revealer > box button:checked, popover.background.touch-selection button:checked, popover.background.magnifier button:checked, headerbar.selection-mode button:checked:not(.suggested-action):not(.destructive-action) {
   color: white;
 }
 
-.nautilus-window tabbar tab > button.flat:disabled, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable button.sidebar-button:disabled,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable button.sidebar-button:disabled, infobar.warning > revealer > box button:disabled, popover.background.touch-selection button:disabled, popover.background.magnifier button:disabled, headerbar.selection-mode button:disabled:not(.suggested-action):not(.destructive-action) {
+.nautilus-window tabbar tab > button.flat:disabled, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable button.sidebar-button:disabled,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable button.sidebar-button:disabled, infobar.warning > revealer > box button:disabled, popover.background.touch-selection button:disabled, popover.background.magnifier button:disabled, headerbar.selection-mode button:disabled:not(.suggested-action):not(.destructive-action) {
   color: rgba(255, 255, 255, 0.3);
 }
 
-.nautilus-window tabbar tab > button.flat:checked:disabled, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable button.sidebar-button:checked:disabled,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable button.sidebar-button:checked:disabled, infobar.warning > revealer > box button:checked:disabled, popover.background.touch-selection button:checked:disabled, popover.background.magnifier button:checked:disabled, headerbar.selection-mode button:checked:disabled:not(.suggested-action):not(.destructive-action) {
+.nautilus-window tabbar tab > button.flat:checked:disabled, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable button.sidebar-button:checked:disabled,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable button.sidebar-button:checked:disabled, infobar.warning > revealer > box button:checked:disabled, popover.background.touch-selection button:checked:disabled, popover.background.magnifier button:checked:disabled, headerbar.selection-mode button:checked:disabled:not(.suggested-action):not(.destructive-action) {
   color: rgba(255, 255, 255, 0.5);
 }
 
@@ -702,8 +826,8 @@ row.spin spinbutton > button.image-button.down:checked:disabled:not(.flat):not(.
 
 button {
   min-height: 24px;
-  min-width: 16px;
-  padding: 6px 10px;
+  min-width: 24px;
+  padding: 6px;
   border-radius: 12px;
   font-weight: 500;
 }
@@ -712,9 +836,10 @@ button:drop(active) {
   background-color: alpha(currentColor, 0.08);
 }
 
-.card.category-tile-iconless, .nautilus-window tabbar tab:active > button.flat, .nautilus-window tabbar tab:checked > button.flat, .nautilus-window tabbar tab:selected > button.flat, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:selected button.sidebar-button,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:selected button.sidebar-button, stackswitcher.linked:not(.vertical) > button:not(.suggested-action):not(.destructive-action), placessidebar .navigation-sidebar > row button.sidebar-button, calendar > header > button, row button.circular, check,
-radio, scrollbar button, notebook > header > tabs > arrow, popover.background modelbutton, spinbutton:not(.vertical) > button, spinbutton.vertical > button, tabbar tab button.image-button,
+.card.category-tile-iconless, .nautilus-window tabbar tab:active > button.flat, .nautilus-window tabbar tab:checked > button.flat, .nautilus-window tabbar tab:selected > button.flat, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:selected button.sidebar-button,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:selected button.sidebar-button, stackswitcher.linked:not(.vertical) > button:not(.suggested-action):not(.destructive-action), placessidebar .navigation-sidebar > row button.sidebar-button, calendar > header > button, row button.circular, check,
+radio, scrollbar button, notebook > header > tabs > arrow, popover.background modelbutton, spinbutton > button.image-button.up,
+spinbutton > button.image-button.down, tabbar tab button.image-button,
 dnd tab button.image-button, splitbutton.flat > button,
 splitbutton.flat > menubutton > button, menubutton.flat > button, .nautilus-window headerbar popover.background > contents button.flat:not(.suggested-action):not(.destructive-action), filechooser #pathbarbox > stack > box > button, window.messagedialog .response-area button, window.dialog.message.csd .dialog-action-area > button, .app-notification button, headerbar button:not(.suggested-action):not(.destructive-action), .toolbar > button,
 toolbar > button, dropdown > .linked:not(.vertical) > button:not(:only-child),
@@ -730,9 +855,10 @@ combobox > .linked:not(.vertical) > button:not(:only-child), button.flat {
   color: rgba(255, 255, 255, 0.7);
 }
 
-.card.category-tile-iconless:focus, .nautilus-window tabbar tab:active > button.flat:focus, .nautilus-window tabbar tab:checked > button.flat:focus, .nautilus-window tabbar tab:selected > button.flat:focus, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:selected button.sidebar-button:focus,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:selected button.sidebar-button:focus, stackswitcher.linked:not(.vertical) > button:focus:not(.suggested-action):not(.destructive-action), placessidebar .navigation-sidebar > row button.sidebar-button:focus, calendar > header > button:focus, row button.circular:focus, check:focus,
-radio:focus, scrollbar button:focus, notebook > header > tabs > arrow:focus, popover.background modelbutton:focus, spinbutton:not(.vertical) > button:focus, spinbutton.vertical > button:focus, tabbar tab button.image-button:focus,
+.card.category-tile-iconless:focus, .nautilus-window tabbar tab:active > button.flat:focus, .nautilus-window tabbar tab:checked > button.flat:focus, .nautilus-window tabbar tab:selected > button.flat:focus, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:selected button.sidebar-button:focus,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:selected button.sidebar-button:focus, stackswitcher.linked:not(.vertical) > button:focus:not(.suggested-action):not(.destructive-action), placessidebar .navigation-sidebar > row button.sidebar-button:focus, calendar > header > button:focus, row button.circular:focus, check:focus,
+radio:focus, scrollbar button:focus, notebook > header > tabs > arrow:focus, popover.background modelbutton:focus, spinbutton > button.image-button.up:focus,
+spinbutton > button.image-button.down:focus, tabbar tab button.image-button:focus,
 dnd tab button.image-button:focus, splitbutton.flat > button:focus,
 splitbutton.flat > menubutton > button:focus, menubutton.flat > button:focus, .nautilus-window headerbar popover.background > contents button.flat:focus:not(.suggested-action):not(.destructive-action), filechooser #pathbarbox > stack > box > button:focus, window.messagedialog .response-area button:focus, window.dialog.message.csd .dialog-action-area > button:focus, .app-notification button:focus, headerbar button:focus:not(.suggested-action):not(.destructive-action), .toolbar > button:focus,
 toolbar > button:focus, dropdown > .linked:not(.vertical) > button:focus:not(:only-child),
@@ -741,9 +867,10 @@ combobox > .linked:not(.vertical) > button:focus:not(:only-child), button.flat:f
   color: white;
 }
 
-.card.category-tile-iconless:hover, .nautilus-window tabbar tab:active > button.flat:hover, .nautilus-window tabbar tab:checked > button.flat:hover, .nautilus-window tabbar tab:selected > button.flat:hover, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:selected button.sidebar-button:hover,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:selected button.sidebar-button:hover, stackswitcher.linked:not(.vertical) > button:hover:not(.suggested-action):not(.destructive-action), placessidebar .navigation-sidebar > row button.sidebar-button:hover, calendar > header > button:hover, row button.circular:hover, check:hover,
-radio:hover, scrollbar button:hover, notebook > header > tabs > arrow:hover, popover.background modelbutton:hover, spinbutton:not(.vertical) > button:hover, spinbutton.vertical > button:hover, tabbar tab button.image-button:hover,
+.card.category-tile-iconless:hover, .nautilus-window tabbar tab:active > button.flat:hover, .nautilus-window tabbar tab:checked > button.flat:hover, .nautilus-window tabbar tab:selected > button.flat:hover, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:selected button.sidebar-button:hover,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:selected button.sidebar-button:hover, stackswitcher.linked:not(.vertical) > button:hover:not(.suggested-action):not(.destructive-action), placessidebar .navigation-sidebar > row button.sidebar-button:hover, calendar > header > button:hover, row button.circular:hover, check:hover,
+radio:hover, scrollbar button:hover, notebook > header > tabs > arrow:hover, popover.background modelbutton:hover, spinbutton > button.image-button.up:hover,
+spinbutton > button.image-button.down:hover, tabbar tab button.image-button:hover,
 dnd tab button.image-button:hover, splitbutton.flat > button:hover,
 splitbutton.flat > menubutton > button:hover, menubutton.flat > button:hover, .nautilus-window headerbar popover.background > contents button.flat:hover:not(.suggested-action):not(.destructive-action), filechooser #pathbarbox > stack > box > button:hover, window.messagedialog .response-area button:hover, window.dialog.message.csd .dialog-action-area > button:hover, .app-notification button:hover, headerbar button:hover:not(.suggested-action):not(.destructive-action), .toolbar > button:hover,
 toolbar > button:hover, dropdown > .linked:not(.vertical) > button:hover:not(:only-child),
@@ -752,9 +879,10 @@ combobox > .linked:not(.vertical) > button:hover:not(:only-child), button.flat:h
   color: white;
 }
 
-.card.category-tile-iconless:active, .nautilus-window tabbar tab:active > button.flat:active, .nautilus-window tabbar tab:checked > button.flat:active, .nautilus-window tabbar tab:selected > button.flat:active, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:selected button.sidebar-button:active,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:selected button.sidebar-button:active, stackswitcher.linked:not(.vertical) > button:active:not(.suggested-action):not(.destructive-action), placessidebar .navigation-sidebar > row button.sidebar-button:active, calendar > header > button:active, row button.circular:active, check:active,
-radio:active, scrollbar button:active, notebook > header > tabs > arrow:active, popover.background modelbutton:active, spinbutton:not(.vertical) > button:active, spinbutton.vertical > button:active, tabbar tab button.image-button:active,
+.card.category-tile-iconless:active, .nautilus-window tabbar tab:active > button.flat:active, .nautilus-window tabbar tab:checked > button.flat:active, .nautilus-window tabbar tab:selected > button.flat:active, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:selected button.sidebar-button:active,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:selected button.sidebar-button:active, stackswitcher.linked:not(.vertical) > button:active:not(.suggested-action):not(.destructive-action), placessidebar .navigation-sidebar > row button.sidebar-button:active, calendar > header > button:active, row button.circular:active, check:active,
+radio:active, scrollbar button:active, notebook > header > tabs > arrow:active, popover.background modelbutton:active, spinbutton > button.image-button.up:active,
+spinbutton > button.image-button.down:active, tabbar tab button.image-button:active,
 dnd tab button.image-button:active, splitbutton.flat > button:active,
 splitbutton.flat > menubutton > button:active, menubutton.flat > button:active, .nautilus-window headerbar popover.background > contents button.flat:active:not(.suggested-action):not(.destructive-action), filechooser #pathbarbox > stack > box > button:active, window.messagedialog .response-area button:active, window.dialog.message.csd .dialog-action-area > button:active, .app-notification button:active, headerbar button:active:not(.suggested-action):not(.destructive-action), .toolbar > button:active,
 toolbar > button:active, dropdown > .linked:not(.vertical) > button:active:not(:only-child),
@@ -767,9 +895,10 @@ combobox > .linked:not(.vertical) > button:active:not(:only-child), button.flat:
   color: white;
 }
 
-.card.category-tile-iconless:disabled, .nautilus-window tabbar tab:active > button.flat:disabled, .nautilus-window tabbar tab:checked > button.flat:disabled, .nautilus-window tabbar tab:selected > button.flat:disabled, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:selected button.sidebar-button:disabled,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:selected button.sidebar-button:disabled, stackswitcher.linked:not(.vertical) > button:disabled:not(.suggested-action):not(.destructive-action), placessidebar .navigation-sidebar > row button.sidebar-button:disabled, calendar > header > button:disabled, row button.circular:disabled, check:disabled,
-radio:disabled, scrollbar button:disabled, notebook > header > tabs > arrow:disabled, popover.background modelbutton:disabled, spinbutton:not(.vertical) > button:disabled, spinbutton.vertical > button:disabled, tabbar tab button.image-button:disabled,
+.card.category-tile-iconless:disabled, .nautilus-window tabbar tab:active > button.flat:disabled, .nautilus-window tabbar tab:checked > button.flat:disabled, .nautilus-window tabbar tab:selected > button.flat:disabled, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:selected button.sidebar-button:disabled,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:selected button.sidebar-button:disabled, stackswitcher.linked:not(.vertical) > button:disabled:not(.suggested-action):not(.destructive-action), placessidebar .navigation-sidebar > row button.sidebar-button:disabled, calendar > header > button:disabled, row button.circular:disabled, check:disabled,
+radio:disabled, scrollbar button:disabled, notebook > header > tabs > arrow:disabled, popover.background modelbutton:disabled, spinbutton > button.image-button.up:disabled,
+spinbutton > button.image-button.down:disabled, tabbar tab button.image-button:disabled,
 dnd tab button.image-button:disabled, splitbutton.flat > button:disabled,
 splitbutton.flat > menubutton > button:disabled, menubutton.flat > button:disabled, .nautilus-window headerbar popover.background > contents button.flat:disabled:not(.suggested-action):not(.destructive-action), filechooser #pathbarbox > stack > box > button:disabled, window.messagedialog .response-area button:disabled, window.dialog.message.csd .dialog-action-area > button:disabled, .app-notification button:disabled, headerbar button:disabled:not(.suggested-action):not(.destructive-action), .toolbar > button:disabled,
 toolbar > button:disabled, dropdown > .linked:not(.vertical) > button:disabled:not(:only-child),
@@ -845,7 +974,7 @@ button.text-button.image-button image:not(:only-child) {
 }
 
 .linked:not(.vertical) > button.flat:focus, .linked.vertical > button.flat:focus {
-  box-shadow: inset 0 0 0 9999px alpha(currentColor, 0.08);
+  box-shadow: inset 0 0 0 2px alpha(currentColor, 0.08);
 }
 
 .linked:not(.vertical) > menubutton:first-child > button {
@@ -1010,7 +1139,8 @@ radio label, headerbar windowcontrols button:not(.suggested-action):not(.destruc
   padding: 0;
 }
 
-.nautilus-window .floating-bar button, placessidebar .navigation-sidebar > row button.sidebar-button, notebook > header tab button.flat, popover.menu box.circular-buttons button.circular.image-button.model, spinbutton:not(.vertical) > button, spinbutton.vertical > button {
+.floating-bar button, placessidebar .navigation-sidebar > row button.sidebar-button, notebook > header tab button.flat, popover.menu box.circular-buttons button.circular.image-button.model, spinbutton > button.image-button.up,
+spinbutton > button.image-button.down {
   min-height: 24px;
   min-width: 24px;
   padding: 0;
@@ -1132,7 +1262,7 @@ button.link > label {
 /*****************
  * GtkSpinButton *
  *****************/
-spinbutton:not(.vertical), spinbutton.vertical {
+spinbutton {
   transition: outline-color 300ms cubic-bezier(0, 0, 0.2, 1), outline-width 300ms cubic-bezier(0, 0, 0.2, 1), outline-offset 300ms cubic-bezier(0, 0, 0.2, 1);
   outline: 0 solid transparent;
   outline-offset: 4px;
@@ -1143,7 +1273,7 @@ spinbutton:not(.vertical), spinbutton.vertical {
   border-spacing: 0;
 }
 
-spinbutton:not(.vertical):focus-within, spinbutton.vertical:focus-within {
+spinbutton:focus-within {
   background-color: alpha(currentColor, 0.05);
   color: white;
   outline-color: #66BB6A;
@@ -1151,7 +1281,7 @@ spinbutton:not(.vertical):focus-within, spinbutton.vertical:focus-within {
   outline-offset: -2px;
 }
 
-spinbutton:not(.vertical):disabled, spinbutton.vertical:disabled {
+spinbutton:disabled {
   background-color: alpha(currentColor, 0.05);
   color: rgba(255, 255, 255, 0.5);
   outline: none;
@@ -1159,7 +1289,7 @@ spinbutton:not(.vertical):disabled, spinbutton.vertical:disabled {
   opacity: 1;
 }
 
-spinbutton:not(.vertical) > text, spinbutton.vertical > text {
+spinbutton > text {
   margin: 0;
   border-image: none;
   border-radius: 0;
@@ -1167,15 +1297,19 @@ spinbutton:not(.vertical) > text, spinbutton.vertical > text {
   background-color: transparent;
 }
 
-spinbutton:not(.vertical) > button, spinbutton.vertical > button {
+spinbutton > button.image-button.up,
+spinbutton > button.image-button.down {
   padding: 0;
-  border: 6px solid transparent;
+  margin: 6px;
+  border: none;
 }
 
-spinbutton:not(.vertical) > button:focus:not(:hover):not(:active):not(:disabled), spinbutton.vertical > button:focus:not(:hover):not(:active):not(:disabled) {
-  box-shadow: inset 0 0 0 9999px transparent;
+spinbutton > button.image-button.up:focus:not(:hover):not(:active):not(:disabled),
+spinbutton > button.image-button.down:focus:not(:hover):not(:active):not(:disabled) {
+  background-color: transparent;
   color: rgba(255, 255, 255, 0.7);
   outline: none;
+  box-shadow: none;
 }
 
 spinbutton:not(.vertical) > text {
@@ -1184,11 +1318,11 @@ spinbutton:not(.vertical) > text {
 }
 
 spinbutton:not(.vertical) > button.up:dir(ltr), spinbutton:not(.vertical) > button.down:dir(rtl) {
-  margin-left: -3px;
+  margin-left: 3px;
 }
 
 spinbutton:not(.vertical) > button.up:dir(rtl), spinbutton:not(.vertical) > button.down:dir(ltr) {
-  margin-right: -3px;
+  margin-right: 3px;
 }
 
 spinbutton.vertical:disabled {
@@ -1201,12 +1335,11 @@ spinbutton.vertical > text {
   padding: 0;
 }
 
-spinbutton.vertical > button.up {
-  margin: 0 3px;
-}
-
-spinbutton.vertical > button.down {
-  margin: 0 3px;
+spinbutton.vertical > button.image-button.up,
+spinbutton.vertical > button.image-button.down {
+  margin: 6px;
+  min-width: 30px;
+  min-height: 30px;
 }
 
 list > row spinbutton:not(.vertical) > button {
@@ -1226,6 +1359,10 @@ list > row spinbutton:not(.vertical) > button.up:dir(rtl), list > row spinbutton
  **************/
 dropdown > button > box {
   border-spacing: 6px;
+}
+
+dropdown > button label {
+  margin-left: 6px;
 }
 
 dropdown arrow,
@@ -1374,7 +1511,12 @@ toolbar.osd:backdrop {
 toolbar {
   padding: 6px;
   background-color: #212121;
-  border-spacing: 6px;
+  border-spacing: 0;
+}
+
+.toolbar button.pill,
+toolbar button.pill {
+  padding: 6px 32px;
 }
 
 .osd .toolbar, .osd toolbar {
@@ -1737,12 +1879,10 @@ headerbar button.toggle {
 
 headerbar popover.background button, headerbar popover.background entry, headerbar popover.background spinbutton {
   border-radius: 5px;
-  margin: 0;
 }
 
 headerbar popover.background .linked:not(.vertical) > button:not(.suggested-action):not(.destructive-action) {
   border-radius: 0;
-  margin: 0;
 }
 
 headerbar popover.background .linked:not(.vertical) > button:not(.suggested-action):not(.destructive-action):first-child {
@@ -1758,7 +1898,6 @@ headerbar popover.background .linked:not(.vertical) > button:not(.suggested-acti
 }
 
 headerbar stackswitcher {
-  margin: 6px 0;
   border-radius: 9999px;
 }
 
@@ -1804,7 +1943,7 @@ headerbar stackswitcher.linked:not(.vertical) > button:not(.suggested-action):no
 }
 
 headerbar > windowhandle > box {
-  padding: 0 6px;
+  padding: 6px;
 }
 
 headerbar > windowhandle > box,
@@ -1825,35 +1964,10 @@ headerbar > windowhandle > box > widget > box.end:dir(ltr) {
   margin-left: 6px;
 }
 
-headerbar entry,
-headerbar spinbutton,
-headerbar button,
-headerbar stackswitcher,
-headerbar menubutton,
-headerbar splitbutton {
-  margin-top: 6px;
-  margin-bottom: 6px;
-}
-
-headerbar menubutton > button,
-headerbar spinbutton > button,
-headerbar splitbutton > button,
-headerbar splitbutton > menubutton,
-headerbar .linked > menubutton,
-headerbar entry > menubutton {
-  margin-top: 0;
-  margin-bottom: 0;
-}
-
-headerbar switch {
-  margin-top: 12px;
-  margin-bottom: 12px;
-}
-
 headerbar.selection-mode {
   transition: background-color 0.1ms 225ms, color 75ms cubic-bezier(0, 0, 0.2, 1);
   animation: ripple-on-headerbar 225ms cubic-bezier(0, 0, 0.2, 1);
-  box-shadow: inset 0 1px rgba(255, 255, 255, 0.2);
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.12);
   background-color: #66BB6A;
   color: white;
 }
@@ -1876,7 +1990,7 @@ headerbar.selection-mode .selection-menu .arrow {
 }
 
 headerbar .selection-mode {
-  box-shadow: inset 0 1px rgba(255, 255, 255, 0.2);
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.12);
   background-color: #66BB6A;
 }
 
@@ -1897,6 +2011,10 @@ headerbar.default-decoration {
 .tiled headerbar.default-decoration, .maximized headerbar.default-decoration, .fullscreen headerbar.default-decoration {
   box-shadow: none;
   border-radius: 0;
+}
+
+headerbar.default-decoration > windowhandle > box {
+  padding: 0 6px;
 }
 
 headerbar.default-decoration windowcontrols button,
@@ -1986,10 +2104,14 @@ pathbar > button.slider-button {
 }
 
 headerbar .pathbar {
-  margin-top: 6px;
-  margin-bottom: 6px;
   background-color: rgba(255, 255, 255, 0.04);
   color: rgba(255, 255, 255, 0.7);
+}
+
+headerbar .pathbar button {
+  margin: 0;
+  min-height: 20px;
+  border-radius: 10px;
 }
 
 .pathbar > button {
@@ -2746,11 +2868,11 @@ scrollbar > range.fine-tune > trough > slider {
 }
 
 scrollbar > range.fine-tune.horizontal > trough > slider {
-  margin: 2px 0;
+  margin: 3px;
 }
 
 scrollbar > range.fine-tune.vertical > trough > slider {
-  margin: 0 2px;
+  margin: 3px;
 }
 
 scrollbar.overlay-indicator:not(.fine-tune) > range > trough > slider {
@@ -2813,6 +2935,15 @@ scrollbar.overlay-indicator.dragging, scrollbar.overlay-indicator.hovering {
   background-color: rgba(60, 60, 60, 0.9);
 }
 
+scrollbar.overlay-indicator.dragging > range > trough, scrollbar.overlay-indicator.hovering > range > trough {
+  padding: 0;
+  margin: 0;
+}
+
+scrollbar.overlay-indicator.dragging > range > trough > slider, scrollbar.overlay-indicator.hovering > range > trough > slider {
+  margin: 3px;
+}
+
 scrollbar.horizontal > range > trough > slider {
   min-width: 24px;
 }
@@ -2860,7 +2991,7 @@ switch {
 }
 
 switch:checked {
-  background-color: rgba(102, 187, 106, 0.5);
+  background-color: color-mix(in srgb, #66BB6A 50%, transparent);
 }
 
 switch:disabled {
@@ -2950,7 +3081,7 @@ radio:indeterminate:disabled {
 
 check:not(:hover):focus,
 radio:not(:hover):focus {
-  box-shadow: inset 0 0 0 9999px transparent;
+  background-color: transparent;
 }
 
 popover modelbutton check, popover modelbutton radio {
@@ -3223,13 +3354,12 @@ scale > trough > slider:active {
 }
 
 scale > trough > highlight {
-  transition: background-image 75ms cubic-bezier(0, 0, 0.2, 1);
-  background-image: image(#66BB6A);
+  transition: background-color 75ms cubic-bezier(0, 0, 0.2, 1);
+  background-color: #66BB6A;
 }
 
 scale > trough > highlight:disabled {
-  background-color: #212121;
-  background-image: image(rgba(255, 255, 255, 0.3));
+  background-color: rgba(255, 255, 255, 0.3);
 }
 
 scale > trough > fill {
@@ -3654,7 +3784,7 @@ scrolledwindow > junction {
   background-color: #2C2C2C;
 }
 
-* scrolledwindow > undershoot {
+scrolledwindow > undershoot.top, scrolledwindow > undershoot.bottom, scrolledwindow > undershoot.left, scrolledwindow > undershoot.right {
   box-shadow: none;
 }
 
@@ -3798,7 +3928,7 @@ button row.activatable, button row.activatable:hover, button row.activatable.has
   animation: none;
 }
 
-button:checked row {
+button:checked row.activatable, button:checked:hover row.activatable {
   color: white;
 }
 
@@ -3816,8 +3946,17 @@ row:selected:disabled {
   color: rgba(255, 255, 255, 0.5);
 }
 
+row:disabled, row:disabled > .header {
+  color: rgba(255, 255, 255, 0.3);
+}
+
 treeexpander {
   border-spacing: 4px;
+}
+
+columnview > listview {
+  border-spacing: 3px;
+  padding: 3px 0;
 }
 
 columnview > listview > row {
@@ -3825,7 +3964,7 @@ columnview > listview > row {
 }
 
 columnview > listview > row > cell {
-  padding: 8px 6px;
+  padding: 3px;
 }
 
 columnview > listview > row > cell:not(:first-child) {
@@ -3858,7 +3997,7 @@ columnview.data-table > listview > row > cell {
 }
 
 columnview ~ undershoot.top {
-  box-shadow: inset 0 1px rgba(255, 255, 255, 0.12);
+  box-shadow: none;
 }
 
 columnview row:not(:selected) cell editablelabel:not(.editing):focus-within {
@@ -3991,12 +4130,13 @@ row.entry.monospace text {
 
 row.spin spinbutton {
   background: none;
-  border-spacing: 6px;
   box-shadow: none;
+  border-spacing: 6px;
 }
 
-row.spin spinbutton, row.spin spinbutton:focus {
+row.spin spinbutton, row.spin spinbutton:focus row.spin spinbutton:focus-within {
   outline: none;
+  background: none;
 }
 
 row.spin spinbutton > button.image-button.up:not(.flat):not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque):last-child, row.spin spinbutton > button.image-button.up:not(.flat):not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque):last-child:dir(ltr):last-child, row.spin spinbutton > button.image-button.up:not(.flat):not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque):last-child:dir(rtl):first-child,
@@ -4005,7 +4145,8 @@ row.spin spinbutton > button.image-button.down:not(.flat):not(.raised):not(.sugg
 row.spin spinbutton > button.image-button.down:not(.flat):not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque):dir(rtl):first-child {
   min-width: 28px;
   min-height: 28px;
-  margin: 10px 2px;
+  padding: 0;
+  margin: 6px 2px;
   border: none;
 }
 
@@ -4120,7 +4261,7 @@ list.boxed-list > row.expander row.header, row.expander list.nested > row {
 .osd list.boxed-list > row:focus:focus-visible,
 .osd list.boxed-list > row.expander row.header:focus:focus-visible,
 list.boxed-list > row.expander .osd row.header:focus:focus-visible, .osd row.expander list.nested > row:focus:focus-visible, row.expander .osd list.nested > row:focus:focus-visible {
-  outline-color: rgba(255, 255, 255, 0.04);
+  outline-color: alpha(currentColor, 0.08);
 }
 
 row.expander {
@@ -4185,17 +4326,15 @@ row.button > box {
 }
 
 row.button > box > .icon:disabled {
-  filter: Opacity(0.45);
+  filter: opacity(0.45);
 }
 
-row.button.suggested-action, row.button.destructive-action {
+row.button.suggested-action {
   color: #66BB6A;
 }
 
 row.button.destructive-action {
-  --accent-bg-color: $destructive;
-  --accent-fg-color: on($destructive);
-  --accent-color: $destructive;
+  color: #F44336;
 }
 
 /*****************
@@ -4623,8 +4762,8 @@ separator.sidebar.spacer {
 }
 
 .navigation-sidebar > row {
-  min-height: 24px;
-  padding: 6px 9px;
+  min-height: 36px;
+  padding: 0 9px;
   border-radius: 0 9999px 9999px 0;
   margin: 0 6px 0 0;
 }
@@ -4662,15 +4801,6 @@ separator.sidebar.spacer {
 /****************
  * File chooser *
  ****************/
-row image.sidebar-icon {
-  transition: color 75ms cubic-bezier(0, 0, 0.2, 1);
-  color: rgba(255, 255, 255, 0.7);
-}
-
-row image.sidebar-icon:disabled {
-  color: rgba(255, 255, 255, 0.3);
-}
-
 placessidebar > viewport.frame {
   border-style: none;
 }
@@ -4696,31 +4826,27 @@ placessidebar .navigation-sidebar > row:selected {
   font-weight: 500;
 }
 
-placessidebar .navigation-sidebar > row:selected image.sidebar-icon {
-  color: #66BB6A;
-}
-
 placessidebar .navigation-sidebar > row:disabled {
   color: rgba(255, 255, 255, 0.5);
 }
 
-placessidebar .navigation-sidebar > row image.sidebar-icon:dir(ltr) {
+placessidebar .navigation-sidebar > row image:dir(ltr) {
   padding-right: 8px;
 }
 
-placessidebar .navigation-sidebar > row image.sidebar-icon:dir(rtl) {
+placessidebar .navigation-sidebar > row image:dir(rtl) {
   padding-left: 8px;
 }
 
-placessidebar .navigation-sidebar > row label.sidebar-label {
+placessidebar .navigation-sidebar > row label {
   color: inherit;
 }
 
-placessidebar .navigation-sidebar > row label.sidebar-label:dir(ltr) {
+placessidebar .navigation-sidebar > row label:dir(ltr) {
   padding-right: 2px;
 }
 
-placessidebar .navigation-sidebar > row label.sidebar-label:dir(rtl) {
+placessidebar .navigation-sidebar > row label:dir(rtl) {
   padding-left: 2px;
 }
 
@@ -4732,13 +4858,8 @@ placessidebar .navigation-sidebar > row.sidebar-new-bookmark-row {
   color: #66BB6A;
 }
 
-placessidebar .navigation-sidebar > row.sidebar-new-bookmark-row image.sidebar-icon {
-  color: #66BB6A;
-}
-
 placessidebar .navigation-sidebar > row:drop(active) {
-  transition: all 75ms cubic-bezier(0, 0, 0.2, 1), box-shadow 0ms;
-  box-shadow: inset 0 0 0 9999px alpha(currentColor, 0.08);
+  background-color: alpha(currentColor, 0.08);
 }
 
 placesview .server-list-button > image {
@@ -4753,6 +4874,14 @@ placesview .server-list-button:checked > image {
 
 placesview > actionbar > revealer > box > label {
   border-spacing: 6px;
+}
+
+.fr-sidebar > row:not(.fr-sidebar-row) {
+  background-color: transparent;
+}
+
+.fr-sidebar > row.fr-sidebar-row {
+  padding: 6px 9px;
 }
 
 /*********
@@ -4866,7 +4995,8 @@ infobar.action > revealer > box *:link, infobar.action:backdrop > revealer > box
 }
 
 infobar.action:hover > revealer > box, infobar.question:hover > revealer > box {
-  background-color: #54b359;
+  background-color: rgba(255, 255, 255, 0.12);
+  background-image: image(#66BB6A);
 }
 
 infobar.warning > revealer > box, infobar.warning:backdrop > revealer > box {
@@ -5055,6 +5185,11 @@ window.csd.maximized, window.csd.fullscreen {
   transition: none;
 }
 
+window.csd.ssd-frame {
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
 window.solid-csd {
   margin: 0;
   padding: 2px;
@@ -5067,13 +5202,17 @@ window.solid-csd:backdrop {
   background-color: #3C3C3C;
 }
 
+window.ssd {
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12);
+}
+
 gridview > child:selected, calendar:selected, calendar > grid > label.day-number:selected {
   background-color: alpha(currentColor, 0.06);
 }
 
 .view:selected, iconview:selected, flowbox > flowboxchild:selected, calendar > grid > label.today, stacksidebar row:selected {
   color: #66BB6A;
-  background-color: rgba(102, 187, 106, 0.2);
+  background-color: color-mix(in srgb, #66BB6A 20%, transparent);
 }
 
 textview text selection:focus, textview text selection, label > selection, entry > text > selection, calendar > grid > label.today:selected {
@@ -5294,6 +5433,10 @@ popover.entry-completion > contents {
   border-left: none;
 }
 
+.nautilus-window .sidebar-pane .toolbar {
+  margin: 0 0 12px 6px;
+}
+
 .nautilus-window flap.unfolded > placessidebar,
 .nautilus-window .sidebar-pane > toolbarview > placessidebar {
   background-color: #2C2C2C;
@@ -5320,116 +5463,116 @@ popover.entry-completion > contents {
   border-radius: 0 0 12px 12px;
 }
 
-.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar {
+.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar {
   padding: 16px 0 16px 0;
   background: none;
   border-radius: 12px;
 }
 
-.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > separator,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > separator {
+.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > separator,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > separator {
   background: none;
 }
 
-.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable {
+.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable {
   border-radius: 0;
   padding: 0;
   margin: -8px 0 -8px 0;
   animation: none;
 }
 
-.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable > revealer.sidebar-revealer,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable > revealer.sidebar-revealer {
+.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable > revealer.sidebar-revealer,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable > revealer.sidebar-revealer {
   padding-left: 12px;
   padding-right: 0;
 }
 
-.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable > revealer.sidebar-revealer > box,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable > revealer.sidebar-revealer > box {
+.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable > revealer.sidebar-revealer > box,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable > revealer.sidebar-revealer > box {
   padding-right: 18px;
   padding-left: 0;
 }
 
-.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:focus, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:hover, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:active,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:focus,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:hover,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:active {
+.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:focus, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:hover, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:active,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:focus,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:hover,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:active {
   background: none;
   box-shadow: none;
   animation: none;
 }
 
-.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable image.sidebar-icon, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable label.sidebar-label,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable image.sidebar-icon,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable label.sidebar-label {
+.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable image, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable label,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable image,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable label {
   color: rgba(255, 255, 255, 0.7);
 }
 
-.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable image.sidebar-icon,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable image.sidebar-icon {
+.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable image,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable image {
   padding-right: 6px;
 }
 
-.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable label.sidebar-label,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable label.sidebar-label {
+.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable label,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable label {
   color: inherit;
   min-height: 54px;
   padding-left: 6px;
 }
 
-.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable.sidebar-placeholder-row,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable.sidebar-placeholder-row {
+.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable.sidebar-placeholder-row,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable.sidebar-placeholder-row {
   background-color: transparent;
 }
 
-.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:drop(active),
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:drop(active) {
+.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:drop(active),
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:drop(active) {
   border-radius: 0;
   border-radius: 9999px 0 0 9999px;
   background-color: rgba(245, 124, 0, 0.1);
 }
 
-.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:drop(active), .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:drop(active) image.sidebar-icon, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:drop(active) label.sidebar-label,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:drop(active),
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:drop(active) image.sidebar-icon,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:drop(active) label.sidebar-label {
+.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:drop(active), .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:drop(active) image, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:drop(active) label,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:drop(active),
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:drop(active) image,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:drop(active) label {
   color: #F57C00;
 }
 
-.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:hover image.sidebar-icon, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:hover label.sidebar-label,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:hover image.sidebar-icon,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:hover label.sidebar-label {
+.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:hover image, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:hover label,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:hover image,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:hover label {
   color: #66BB6A;
 }
 
-.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:selected,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:selected {
+.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:selected,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:selected {
   background-color: transparent;
   font-weight: 700;
 }
 
-.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:selected image.sidebar-icon,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:selected image.sidebar-icon {
+.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:selected image,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:selected image {
   color: #66BB6A;
 }
 
-.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:selected image.sidebar-icon, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:selected label.sidebar-label,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:selected image.sidebar-icon,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:selected label.sidebar-label {
+.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:selected image, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:selected label,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:selected image,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:selected label {
   color: #66BB6A;
 }
 
-.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:selected button.sidebar-button,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:selected button.sidebar-button {
+.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:selected button.sidebar-button,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:selected button.sidebar-button {
   color: #66BB6A;
 }
 
-.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:selected > revealer > box,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:selected > revealer > box {
+.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:selected > revealer > box,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:selected > revealer > box {
   color: #66BB6A;
   background-color: #2C2C2C;
   border: none;
@@ -5439,20 +5582,20 @@ popover.entry-completion > contents {
   border-image-source: -gtk-scaled(url("assets/row-selected-dark.png"), url("assets/row-selected-dark@2.png"));
 }
 
-.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:selected label.sidebar-label,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:selected label.sidebar-label {
+.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:selected label,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:selected label {
   margin-left: 10px;
 }
 
-.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:selected button.sidebar-button,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:selected button.sidebar-button {
+.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:selected button.sidebar-button,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:selected button.sidebar-button {
   color: #66BB6A;
 }
 
-.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:disabled, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:disabled image.sidebar-icon, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:disabled label.sidebar-label,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:disabled,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:disabled image.sidebar-icon,
-.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:disabled label.sidebar-label {
+.nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:disabled, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:disabled image, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:disabled label,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:disabled,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:disabled image,
+.nautilus-window .sidebar-pane > toolbarview > placessidebar > scrolledwindow > viewport list.navigation-sidebar > row.activatable:disabled label {
   color: rgba(255, 255, 255, 0.3);
 }
 
@@ -5508,6 +5651,11 @@ popover.entry-completion > contents {
   color: rgba(255, 255, 255, 0.3);
 }
 
+.nautilus-window .nautilus-list-view #NautilusViewCell,
+.nautilus-window .nautilus-list-view .nautilus-view-cell {
+  padding: 0;
+}
+
 .nautilus-window infobar {
   margin: 3px;
 }
@@ -5521,7 +5669,17 @@ popover.entry-completion > contents {
   border-radius: 6px;
 }
 
-.nautilus-window .floating-bar {
+.nautilus-window #NautilusPathBar,
+.nautilus-window .nautilus-pathbar {
+  background-color: rgba(255, 255, 255, 0.04);
+}
+
+.nautilus-window #NautilusPathButton.current-dir,
+.nautilus-window .nautilus-path-button.current-dir {
+  color: white;
+}
+
+.floating-bar {
   min-height: 28px;
   padding: 3px;
   margin: 6px;
@@ -5532,68 +5690,132 @@ popover.entry-completion > contents {
   color: white;
 }
 
-.nautilus-window .floating-bar button {
+.floating-bar button {
   margin: 4px;
 }
 
-#NautilusViewCell clamp box {
+.nautilus-grid-view child.activatable {
+  padding: 0;
+}
+
+.nautilus-grid-view child.activatable #NautilusViewCell,
+.nautilus-grid-view child.activatable .nautilus-view-cell {
+  padding: 6px;
+}
+
+.nautilus-grid-view child.activatable #NautilusViewCell clamp box,
+.nautilus-grid-view child.activatable .nautilus-view-cell clamp box {
   margin: 0;
   border-spacing: 0;
 }
 
-#NautilusQueryEditor {
+.nautilus-grid-view child.activatable #NautilusViewCell .icon-ui-labels-box,
+.nautilus-grid-view child.activatable .nautilus-view-cell .icon-ui-labels-box {
+  margin: 0 0 12px;
+  border-spacing: 0;
+}
+
+.nautilus-grid-view child.activatable #NautilusViewCell .dim-label, .nautilus-grid-view child.activatable #NautilusViewCell entry > text > placeholder, .nautilus-grid-view child.activatable #NautilusViewCell row label.subtitle, row .nautilus-grid-view child.activatable #NautilusViewCell label.subtitle, .nautilus-grid-view child.activatable #NautilusViewCell row.property > box.header > box.title > .title, .nautilus-grid-view child.activatable #NautilusViewCell row.expander:not(:checked) image.expander-row-arrow, row.expander:not(:checked) .nautilus-grid-view child.activatable #NautilusViewCell image.expander-row-arrow,
+.nautilus-grid-view child.activatable .nautilus-view-cell .dim-label,
+.nautilus-grid-view child.activatable .nautilus-view-cell entry > text > placeholder,
+.nautilus-grid-view child.activatable .nautilus-view-cell row label.subtitle,
+row .nautilus-grid-view child.activatable .nautilus-view-cell label.subtitle,
+.nautilus-grid-view child.activatable .nautilus-view-cell row.property > box.header > box.title > .title,
+.nautilus-grid-view child.activatable .nautilus-view-cell row.expander:not(:checked) image.expander-row-arrow,
+row.expander:not(:checked) .nautilus-grid-view child.activatable .nautilus-view-cell image.expander-row-arrow {
+  border-spacing: 0;
+}
+
+#NautilusQueryEditor,
+.nautilus-query-editor {
   border-radius: 9999px;
   padding: 0 4px 0 8px;
 }
 
-#NautilusQueryEditor > menubutton > button.image-button {
+#NautilusQueryEditor > menubutton > button.image-button,
+.nautilus-query-editor > menubutton > button.image-button {
   min-width: 28px;
   min-height: 28px;
-  margin: 4px 0;
   padding: 0;
+  margin: 4px 0;
 }
 
-#NautilusQueryEditor > text {
+#NautilusQueryEditor > *,
+.nautilus-query-editor > * {
   margin: 0;
 }
 
-#NautilusPathBar {
+#NautilusPathBar,
+.nautilus-pathbar {
   background-color: rgba(255, 255, 255, 0.04);
   border-radius: 9999px;
-  margin: 6px 0;
 }
 
-#NautilusPathBar #NautilusPathButton {
+#NautilusPathBar #NautilusPathButton,
+#NautilusPathBar .nautilus-path-button,
+.nautilus-pathbar #NautilusPathButton,
+.nautilus-pathbar .nautilus-path-button {
   margin: 0 3px;
   border-radius: 9999px;
 }
 
-#NautilusPathBar #NautilusPathButton.current-dir {
+#NautilusPathBar #NautilusPathButton.current-dir,
+#NautilusPathBar .nautilus-path-button.current-dir,
+.nautilus-pathbar #NautilusPathButton.current-dir,
+.nautilus-pathbar .nautilus-path-button.current-dir {
   color: white;
 }
 
-#NautilusPathBar #NautilusPathButton.current-dir:hover, #NautilusPathBar #NautilusPathButton.current-dir:active {
+#NautilusPathBar #NautilusPathButton.current-dir:hover, #NautilusPathBar #NautilusPathButton.current-dir:active,
+#NautilusPathBar .nautilus-path-button.current-dir:hover,
+#NautilusPathBar .nautilus-path-button.current-dir:active,
+.nautilus-pathbar #NautilusPathButton.current-dir:hover,
+.nautilus-pathbar #NautilusPathButton.current-dir:active,
+.nautilus-pathbar .nautilus-path-button.current-dir:hover,
+.nautilus-pathbar .nautilus-path-button.current-dir:active {
   background: none;
   box-shadow: none;
 }
 
-#NautilusPathBar #NautilusPathButton:first-child {
+#NautilusPathBar #NautilusPathButton:first-child,
+#NautilusPathBar .nautilus-path-button:first-child,
+.nautilus-pathbar #NautilusPathButton:first-child,
+.nautilus-pathbar .nautilus-path-button:first-child {
   margin-left: 0;
 }
 
-#NautilusPathBar > menubutton > button {
+#NautilusPathBar.linked > menubutton > button.toggle,
+.nautilus-pathbar.linked > menubutton > button.toggle {
   border-radius: 9999px;
 }
 
-#NautilusQueryEditorTag {
+#NautilusQueryEditorTag,
+.nautilus-query-editor-tag {
   border-radius: 9999px;
 }
 
-#NautilusQueryEditorTag > button {
+#NautilusQueryEditorTag > button,
+.nautilus-query-editor-tag > button {
   margin: 3px;
   padding: 0;
   min-height: 22px;
   min-width: 22px;
+}
+
+#NautilusFileChooser .content-pane,
+.nautilus-file-chooser .content-pane {
+  background-color: #2C2C2C;
+}
+
+.mc-toggle-group {
+  padding: 0;
+  border-radius: 9999px;
+  background-color: rgba(255, 255, 255, 0.04);
+}
+
+.mc-toggle-group > button {
+  border-radius: 9999px;
+  padding: 0 2px;
 }
 
 window.dialog > box > stack > box > box > notebook.frame {
@@ -5642,6 +5864,14 @@ window > widget leaflet.unfolded > separator + box > headerbar {
 
 window > widget leaflet > box > scrolledwindow > viewport > widget > stack {
   background-color: #2C2C2C;
+}
+
+.tweak-titlebar-left + separator {
+  background-color: #2C2C2C;
+}
+
+.tweak-titlebar-left + separator:backdrop {
+  background-color: #3C3C3C;
 }
 
 .large-button {
@@ -5871,23 +6101,27 @@ event widget.content {
   margin: 4px;
 }
 
+weekgrid > event {
+  margin: 5px 4px 0 3px;
+}
+
 event.timed, event:not(.slanted):not(.slanted-start):not(.slanted-end) {
-  border-radius: 12px;
+  border-radius: 5px;
 }
 
 event.timed widget.edge {
-  border-radius: 6px;
+  border-radius: 5px;
   min-width: 5px;
 }
 
 event.slanted-start, event.slanted-end:dir(rtl) {
   padding-left: 16px;
-  border-radius: 0 6px 6px 0;
+  border-radius: 0 5px 5px 0;
 }
 
 event.slanted-end, event.slanted-start:dir(rtl) {
   padding-right: 16px;
-  border-radius: 6px 0 0 6px;
+  border-radius: 5px 0 0 5px;
 }
 
 event:not(.timed).color-dark {
@@ -5895,9 +6129,13 @@ event:not(.timed).color-dark {
   outline-color: rgba(0, 0, 0, 0.3);
 }
 
-event.timed, event:not(.timed).color-light {
+event:not(.timed).color-light {
   color: alpha(black, 0.75);
   outline-color: rgba(255, 255, 255, 0.5);
+}
+
+event.timed {
+  color: rgba(255, 255, 255, 0.7);
 }
 
 popover.event-popover,
@@ -6006,11 +6244,11 @@ datechooser button.day.today dot, datechooser button.day.text-button.today dot {
 }
 
 datechooser button.day.other-month:not(:hover), datechooser button.day.other-month:backdrop, datechooser button.day.text-button.other-month:not(:hover), datechooser button.day.text-button.other-month:backdrop {
-  color: alpha(currentColor, 0.1);
+  color: rgba(255, 255, 255, 0.3);
 }
 
 datechooser button.day.other-month:not(:hover) dot, datechooser button.day.other-month:backdrop dot, datechooser button.day.text-button.other-month:not(:hover) dot, datechooser button.day.text-button.other-month:backdrop dot {
-  background-color: alpha(currentColor, 0.1);
+  background-color: rgba(255, 255, 255, 0.3);
 }
 
 .week-header {
@@ -6656,6 +6894,386 @@ window#desktopwindow {
   background: none;
 }
 
+themeselector,
+panelthemeselector {
+  margin: 9px;
+}
+
+themeselector checkbutton,
+panelthemeselector checkbutton {
+  padding: 0;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 1px;
+  background-clip: content-box;
+  border-radius: 9999px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12);
+}
+
+themeselector checkbutton.follow:checked, themeselector checkbutton.light:checked, themeselector checkbutton.dark:checked,
+panelthemeselector checkbutton.follow:checked,
+panelthemeselector checkbutton.light:checked,
+panelthemeselector checkbutton.dark:checked {
+  box-shadow: inset 0 0 0 2px #66BB6A;
+}
+
+themeselector checkbutton.follow,
+panelthemeselector checkbutton.follow {
+  background-image: linear-gradient(to bottom right, #ffffff 50%, #202020 50%);
+}
+
+themeselector checkbutton.light,
+panelthemeselector checkbutton.light {
+  background-color: #ffffff;
+}
+
+themeselector checkbutton.dark,
+panelthemeselector checkbutton.dark {
+  background-color: #202020;
+}
+
+themeselector checkbutton.theme-selector radio,
+panelthemeselector checkbutton.theme-selector radio {
+  -gtk-icon-source: none;
+  border: none;
+  background: none;
+  box-shadow: none;
+  min-height: 20px;
+  min-width: 20px;
+  padding: 0;
+  margin: 0;
+}
+
+themeselector checkbutton.theme-selector radio:hover, themeselector checkbutton.theme-selector radio:active, themeselector checkbutton.theme-selector radio:checked,
+panelthemeselector checkbutton.theme-selector radio:hover,
+panelthemeselector checkbutton.theme-selector radio:active,
+panelthemeselector checkbutton.theme-selector radio:checked {
+  background-color: transparent;
+  background-image: none;
+}
+
+themeselector checkbutton.theme-selector radio:checked,
+panelthemeselector checkbutton.theme-selector radio:checked {
+  -gtk-icon-size: 20px;
+  -gtk-icon-source: -gtk-scaled(-gtk-recolor(url("assets/scalable/select-symbolic.svg")), -gtk-recolor(url("assets/scalable/select-symbolic@2.svg")));
+  color: white;
+  background-color: #66BB6A;
+}
+
+themeselector checkbutton.theme-selector radio:checked, themeselector checkbutton.theme-selector radio:checked:hover, themeselector checkbutton.theme-selector radio:checked:active,
+panelthemeselector checkbutton.theme-selector radio:checked,
+panelthemeselector checkbutton.theme-selector radio:checked:hover,
+panelthemeselector checkbutton.theme-selector radio:checked:active {
+  box-shadow: 0 2px 3px -1px rgba(0, 0, 0, 0.08), 0 1px 2px 0 rgba(0, 0, 0, 0.1);
+}
+
+themeswitcher {
+  padding: 6px;
+}
+
+themeswitcher .check {
+  min-height: 20px;
+  min-width: 20px;
+  background: none;
+  padding: 0;
+  margin: 0;
+  border-radius: 9999px;
+  color: white;
+  background-color: #66BB6A;
+}
+
+themeswitcher .check, themeswitcher .check:hover, themeswitcher .check:active {
+  box-shadow: 0 2px 3px -1px rgba(0, 0, 0, 0.08), 0 1px 2px 0 rgba(0, 0, 0, 0.1);
+}
+
+themeswitcher checkbutton {
+  padding: 0;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 1px;
+  background-clip: content-box;
+  border-radius: 9999px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12);
+}
+
+themeswitcher checkbutton:checked {
+  box-shadow: inset 0 0 0 2px #66BB6A;
+}
+
+themeswitcher checkbutton radio, themeswitcher checkbutton radio:hover, themeswitcher checkbutton radio:active, themeswitcher checkbutton radio:checked, themeswitcher checkbutton radio:checked:hover, themeswitcher checkbutton radio:checked:active {
+  background-color: transparent;
+  border: none;
+  background: none;
+  box-shadow: none;
+  color: transparent;
+  -gtk-icon-source: none;
+  -gtk-icon-size: 0;
+}
+
+themeswitcher checkbutton.system {
+  background: linear-gradient(-45deg, #1e1e1e 50%, white 50%);
+}
+
+themeswitcher checkbutton.light {
+  color: alpha(black, 0.8);
+  background-color: white;
+}
+
+themeswitcher checkbutton.dark {
+  color: white;
+  background-color: #1e1e1e;
+}
+
+styleselector checkbutton {
+  padding: 0;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0;
+  background-clip: content-box;
+  border-radius: 9999px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12);
+}
+
+styleselector checkbutton:hover {
+  box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.12);
+}
+
+styleselector checkbutton:checked {
+  box-shadow: inset 0 0 0 2px #66BB6A;
+}
+
+styleselector checkbutton > radio {
+  min-height: 20px;
+  min-width: 20px;
+  padding: 0;
+  margin: 0;
+}
+
+styleselector checkbutton > radio, styleselector checkbutton > radio:hover, styleselector checkbutton > radio:focus, styleselector checkbutton > radio:not(:focus) {
+  color: transparent;
+  border: none;
+  background: none;
+  box-shadow: none;
+  -gtk-icon-source: none;
+  -gtk-icon-size: 0;
+}
+
+styleselector checkbutton > radio:checked, styleselector checkbutton > radio:checked:hover, styleselector checkbutton > radio:checked:focus, styleselector checkbutton > radio:checked:not(:focus), styleselector checkbutton > radio:active, styleselector checkbutton > radio:active:hover, styleselector checkbutton > radio:active:focus, styleselector checkbutton > radio:active:not(:focus) {
+  -gtk-icon-size: 20px;
+  -gtk-icon-source: -gtk-scaled(-gtk-recolor(url("assets/scalable/select-symbolic.svg")), -gtk-recolor(url("assets/scalable/select-symbolic@2.svg")));
+  color: white;
+  background-color: #66BB6A;
+  box-shadow: 0 2px 3px -1px rgba(0, 0, 0, 0.08), 0 1px 2px 0 rgba(0, 0, 0, 0.1);
+}
+
+.note-window headerbar, .note-window headerbar:backdrop {
+  box-shadow: none;
+}
+
+.note-window.style-yellow, .note-window.style-yellow .text-view.view, .note-window.style-yellow .text-view.view > text, .note-window.style-yellow headerbar {
+  background-color: #FBC02D;
+  color: rgba(0, 0, 0, 0.87);
+}
+
+.note-window.style-yellow * {
+  color: rgba(0, 0, 0, 0.87);
+}
+
+.note-window.style-yellow .text-view.view > text > selection {
+  background-color: rgba(0, 0, 0, 0.26);
+}
+
+.note-window.style-yellow popover > arrow,
+.note-window.style-yellow popover > contents {
+  background-color: #fccf5f;
+  color: rgba(0, 0, 0, 0.87);
+}
+
+.note-window.style-pink, .note-window.style-pink .text-view.view, .note-window.style-pink .text-view.view > text, .note-window.style-pink headerbar {
+  background-color: #F06292;
+  color: white;
+}
+
+.note-window.style-pink * {
+  color: white;
+}
+
+.note-window.style-pink .text-view.view > text > selection {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.note-window.style-pink popover > arrow,
+.note-window.style-pink popover > contents {
+  background-color: #f491b2;
+  color: white;
+}
+
+.note-window.style-green, .note-window.style-green .text-view.view, .note-window.style-green .text-view.view > text, .note-window.style-green headerbar {
+  background-color: #66BB6A;
+  color: white;
+}
+
+.note-window.style-green * {
+  color: white;
+}
+
+.note-window.style-green .text-view.view > text > selection {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.note-window.style-green popover > arrow,
+.note-window.style-green popover > contents {
+  background-color: #89cb8c;
+  color: white;
+}
+
+.note-window.style-purple, .note-window.style-purple .text-view.view, .note-window.style-purple .text-view.view > text, .note-window.style-purple headerbar {
+  background-color: #BA68C8;
+  color: white;
+}
+
+.note-window.style-purple * {
+  color: white;
+}
+
+.note-window.style-purple .text-view.view > text > selection {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.note-window.style-purple popover > arrow,
+.note-window.style-purple popover > contents {
+  background-color: #cb8dd6;
+  color: white;
+}
+
+.note-window.style-blue, .note-window.style-blue .text-view.view, .note-window.style-blue .text-view.view > text, .note-window.style-blue headerbar {
+  background-color: #3281EA;
+  color: white;
+}
+
+.note-window.style-blue * {
+  color: white;
+}
+
+.note-window.style-blue .text-view.view > text > selection {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.note-window.style-blue popover > arrow,
+.note-window.style-blue popover > contents {
+  background-color: #609def;
+  color: white;
+}
+
+.note-window.style-gray, .note-window.style-gray .text-view.view, .note-window.style-gray .text-view.view > text, .note-window.style-gray headerbar {
+  background-color: #727272;
+  color: white;
+}
+
+.note-window.style-gray * {
+  color: white;
+}
+
+.note-window.style-gray .text-view.view > text > selection {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.note-window.style-gray popover > arrow,
+.note-window.style-gray popover > contents {
+  background-color: #8c8c8c;
+  color: white;
+}
+
+.note-window.style-charcoal, .note-window.style-charcoal .text-view.view, .note-window.style-charcoal .text-view.view > text, .note-window.style-charcoal headerbar {
+  background-color: #333333;
+  color: white;
+}
+
+.note-window.style-charcoal * {
+  color: white;
+}
+
+.note-window.style-charcoal .text-view.view > text > selection {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.note-window.style-charcoal popover > arrow,
+.note-window.style-charcoal popover > contents {
+  background-color: #444444;
+  color: white;
+}
+
+window.background.chromium {
+  background-color: #2C2C2C;
+}
+
+window.background.chromium headerbar.header-bar.titlebar {
+  padding: 0 12px;
+  background-color: #212121;
+  color: white;
+  border-radius: 18px 18px 0 0;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  border: none;
+}
+
+window.background.chromium headerbar.header-bar.titlebar:backdrop {
+  background-color: #212121;
+  color: rgba(255, 255, 255, 0.5);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  border: none;
+}
+
+window.background.chromium headerbar.header-bar.titlebar button.titlebutton {
+  min-height: 24px;
+  min-width: 24px;
+  margin: 6px 3px;
+  padding: 0;
+}
+
+.main-window {
+  background: linear-gradient(127deg, color-mix(in srgb, var(--background-color-0) 55%, transparent), color-mix(in srgb, var(--background-color-0) 0%, transparent) 70.71%), linear-gradient(217deg, color-mix(in srgb, var(--background-color-1) 55%, transparent), color-mix(in srgb, var(--background-color-1) 0%, transparent) 70.71%), linear-gradient(336deg, color-mix(in srgb, var(--background-color-2) 55%, transparent), color-mix(in srgb, var(--background-color-2) 0%, transparent) 70.71%);
+  transition-property: background;
+  transition-duration: 250ms;
+  transition-timing-function: ease;
+}
+
+.main-window .content-pane, .main-window .content-pane:backdrop, .main-window .sidebar-pane, .main-window .sidebar-pane:backdrop {
+  background-color: transparent;
+}
+
+scrollbar,
+scrollbar.overlay-indicator {
+  border: none;
+}
+
+scrollbar, scrollbar.dragging, scrollbar.hovering,
+scrollbar.overlay-indicator,
+scrollbar.overlay-indicator.dragging,
+scrollbar.overlay-indicator.hovering {
+  background-color: transparent;
+}
+
+.main-window > overlay-split-view > widget.background > playlistview {
+  background: linear-gradient(127deg, color-mix(in srgb, var(--background-color-0) 55%, transparent), color-mix(in srgb, var(--background-color-0) 0%, transparent) 70.71%), linear-gradient(217deg, color-mix(in srgb, var(--background-color-1) 55%, transparent), color-mix(in srgb, var(--background-color-1) 0%, transparent) 70.71%), linear-gradient(336deg, color-mix(in srgb, var(--background-color-2) 55%, transparent), color-mix(in srgb, var(--background-color-2) 0%, transparent) 70.71%), var(--window-bg-color);
+  transition-property: background;
+  transition-duration: 250ms;
+  transition-timing-function: ease;
+}
+
+.main-window volume > scale trough highlight {
+  background: color-mix(in srgb, var(--accent-bg-color) var(--dim-opacity), transparent);
+}
+
+.main-window songcover picture.cover {
+  background: linear-gradient(to bottom, var(--background-color-0), var(--background-color-1));
+}
+
+.drag-overlay-status-page {
+  background-color: color-mix(in srgb, var(--accent-bg-color) 50%, transparent);
+  color: var(--accent-fg-color);
+  padding: 32px;
+}
+
 avatar {
   border-radius: 9999px;
   font-weight: bold;
@@ -7149,6 +7767,34 @@ preferencesgroup > box button.background-preview-button.toggle:checked {
   outline-color: #66BB6A;
 }
 
+preferencesgroup > box flowbox.background-flowbox > flowboxchild {
+  outline: 2px solid transparent;
+  outline-offset: 0;
+  border-radius: 12px;
+  padding: 3px;
+}
+
+preferencesgroup > box flowbox.background-flowbox > flowboxchild .background-thumbnail {
+  border-radius: 9px;
+}
+
+preferencesgroup > box flowbox.background-flowbox > flowboxchild:hover {
+  outline-color: rgba(255, 255, 255, 0.12);
+}
+
+preferencesgroup > box flowbox.background-flowbox > flowboxchild:active {
+  outline-color: rgba(255, 255, 255, 0.3);
+}
+
+preferencesgroup > box flowbox.background-flowbox > flowboxchild:selected {
+  outline-color: #66BB6A;
+  background-color: transparent;
+}
+
+preferencesgroup > box .cutout-button {
+  background-color: #3C3C3C;
+}
+
 banner > revealer > widget {
   /* There are 2 more instances in _sidebars.css, keep in sync with that */
   background-color: mix(#66BB6A,#2C2C2C,0.7);
@@ -7165,21 +7811,25 @@ banner > revealer > widget:backdrop > label, banner > revealer > widget:backdrop
 }
 
 viewswitcher {
-  margin: 0;
   border-spacing: 3px;
+  min-height: 24px;
 }
 
 viewswitcher.narrow {
   margin-top: 0;
   margin-bottom: 0;
+  min-height: 6px;
+}
+
+headerbar viewswitcher.narrow {
+  margin-top: -6px;
+  margin-bottom: -6px;
 }
 
 viewswitcher.wide {
   border-spacing: 0;
   border-radius: 9999px;
   background-color: rgba(255, 255, 255, 0.04);
-  margin-top: 6px;
-  margin-bottom: 6px;
 }
 
 viewswitcher.wide button.toggle:checked, viewswitcher.wide button.toggle.flat:checked {
@@ -7201,7 +7851,6 @@ viewswitcher.wide button.toggle:checked indicatorbin.needs-attention > indicator
 
 viewswitcher.narrow button.toggle {
   border-radius: 0;
-  margin: 0;
   border: none;
 }
 
@@ -7209,7 +7858,6 @@ viewswitcher button.toggle {
   font-weight: bold;
   padding: 0;
   min-height: 0;
-  margin: 0;
 }
 
 viewswitcher button.toggle > stack > box.narrow {
@@ -7224,6 +7872,13 @@ viewswitcher button.toggle > stack > box.narrow > stack > label {
   padding-right: 8px;
 }
 
+viewswitcher button.toggle > stack > box.narrow > label {
+  min-height: 18px;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-bottom: 0;
+}
+
 viewswitcher button.toggle > stack > box.wide {
   padding: 0 12px;
   border-spacing: 6px;
@@ -7233,33 +7888,27 @@ viewswitcherbar actionbar > revealer > box {
   padding: 0;
 }
 
-viewswitchertitle {
-  margin-top: 0;
-  margin-bottom: 0;
+headerbar viewswitchertitle {
+  margin-top: -6px;
+  margin-bottom: -6px;
 }
 
-viewswitchertitle viewswitcher {
+headerbar viewswitchertitle viewswitcher {
   margin-left: 12px;
   margin-right: 12px;
 }
 
-viewswitchertitle viewswitcher.narrow {
+headerbar viewswitchertitle viewswitcher.narrow {
   margin-top: 0;
   margin-bottom: 0;
 }
 
-viewswitchertitle viewswitcher.narrow button.toggle > stack > box.narrow {
-  padding-top: 0;
-  padding-bottom: 0;
-  border-spacing: 0;
-}
-
-viewswitchertitle viewswitcher.wide {
+headerbar viewswitchertitle viewswitcher.wide {
   margin-top: 6px;
   margin-bottom: 6px;
 }
 
-viewswitchertitle windowtitle {
+headerbar viewswitchertitle windowtitle {
   margin-top: 0;
   margin-bottom: 0;
 }
@@ -7705,14 +8354,14 @@ window.maximized .content-pane headerbar, window.tiled .content-pane headerbar {
   box-shadow: none;
 }
 
-.sidebar-pane toolbarview.undershoot-top scrolledwindow > undershoot.top,
-.content-pane toolbarview.undershoot-top scrolledwindow > undershoot.top {
+.sidebar-pane toolbarview.undershoot-top:not(.view) scrolledwindow > undershoot.top,
+.content-pane toolbarview.undershoot-top:not(.view) scrolledwindow > undershoot.top {
   box-shadow: inset 0 1px rgba(255, 255, 255, 0.12);
   background: linear-gradient(to bottom, alpha(rgba(0, 0, 0, 0.25), 0.75), transparent 4px);
 }
 
-.sidebar-pane toolbarview.undershoot-bottom scrolledwindow > undershoot.bottom,
-.content-pane toolbarview.undershoot-bottom scrolledwindow > undershoot.bottom {
+.sidebar-pane toolbarview.undershoot-bottom:not(.view) scrolledwindow > undershoot.bottom,
+.content-pane toolbarview.undershoot-bottom:not(.view) scrolledwindow > undershoot.bottom {
   box-shadow: inset 0 -1px rgba(255, 255, 255, 0.12);
   background: linear-gradient(to top, alpha(rgba(0, 0, 0, 0.25), 0.75), transparent 4px);
 }
@@ -7753,47 +8402,170 @@ window.maximized .content-pane headerbar, window.tiled .content-pane headerbar {
   background: linear-gradient(to right, alpha(rgba(0, 0, 0, 0.25), 0.75), transparent 4px);
 }
 
-.top-bar {
+toolbarview > .top-bar searchbar > revealer > box,
+toolbarview > .bottom-bar searchbar > revealer > box {
+  background-color: transparent;
+  box-shadow: none;
+}
+
+toolbarview > .top-bar actionbar > revealer > box,
+toolbarview > .bottom-bar actionbar > revealer > box {
+  background-color: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+toolbarview > .top-bar .toolbar,
+toolbarview > .bottom-bar .toolbar {
+  background-color: transparent;
+  padding: 6px;
+  border-spacing: 0;
+}
+
+toolbarview > .top-bar .collapse-spacing,
+toolbarview > .bottom-bar .collapse-spacing {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+toolbarview > .top-bar .collapse-spacing headerbar,
+toolbarview > .bottom-bar .collapse-spacing headerbar {
+  min-height: 48px;
+}
+
+toolbarview > .top-bar .collapse-spacing headerbar > windowhandle > box,
+toolbarview > .bottom-bar .collapse-spacing headerbar > windowhandle > box {
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+
+toolbarview > .top-bar .collapse-spacing headerbar.default-decoration,
+toolbarview > .bottom-bar .collapse-spacing headerbar.default-decoration {
+  min-height: 24px;
+}
+
+toolbarview > .top-bar .collapse-spacing headerbar.default-decoration > windowhandle > box,
+toolbarview > .bottom-bar .collapse-spacing headerbar.default-decoration > windowhandle > box {
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+
+toolbarview > .top-bar .collapse-spacing searchbar > revealer > box,
+toolbarview > .top-bar .collapse-spacing actionbar > revealer > box,
+toolbarview > .bottom-bar .collapse-spacing searchbar > revealer > box,
+toolbarview > .bottom-bar .collapse-spacing actionbar > revealer > box {
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+
+toolbarview > .top-bar .collapse-spacing .toolbar,
+toolbarview > .bottom-bar .collapse-spacing .toolbar {
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+
+toolbarview > .top-bar .collapse-spacing tabbar,
+toolbarview > .bottom-bar .collapse-spacing tabbar {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+toolbarview > .top-bar.raised,
+toolbarview > .bottom-bar.raised {
+  background-color: transparent;
+  color: white;
+}
+
+toolbarview > .top-bar.raised:backdrop,
+toolbarview > .bottom-bar.raised:backdrop {
+  background-color: transparent;
+}
+
+toolbarview > .top-bar:backdrop > windowhandle,
+toolbarview > .bottom-bar:backdrop > windowhandle {
+  filter: none;
+}
+
+toolbarview .top-bar {
   box-shadow: none;
   background-color: #2C2C2C;
 }
 
-.top-bar:backdrop {
+toolbarview .top-bar:backdrop {
   background-color: #3C3C3C;
 }
 
-.info .top-bar, .info .top-bar:backdrop, .about .top-bar, .about .top-bar:backdrop {
+.info toolbarview .top-bar, .info toolbarview .top-bar:backdrop, .about toolbarview .top-bar, .about toolbarview .top-bar:backdrop {
   background-color: transparent;
 }
 
-tabview .top-bar, tabview .top-bar:backdrop {
+tabview toolbarview .top-bar, tabview toolbarview .top-bar:backdrop {
   background-color: #2C2C2C;
 }
 
-.top-bar searchbar {
-  background-color: transparent;
-}
-
-.top-bar searchbar > revealer > box {
-  background-color: #2C2C2C;
-}
-
-.sidebar-pane .top-bar searchbar > revealer > box {
-  background-color: transparent;
-}
-
-.top-bar .collapse-spacing {
+toolbarview .top-bar .collapse-spacing {
   padding: 0;
 }
 
-.top-bar windowhandle {
+toolbarview .top-bar windowhandle {
   filter: none;
 }
 
-.sidebar-pane .top-bar, .sidebar-pane .top-bar:backdrop,
-.content-pane .top-bar,
-.content-pane .top-bar:backdrop {
+toolbarview > .bottom-bar {
+  padding: 0;
+  border-spacing: 0;
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.12);
+  background-color: #242424;
+  color: white;
+}
+
+toolbarview > .bottom-bar:backdrop {
+  background-color: #212121;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+toolbarview > .bottom-bar actionbar > revealer > box {
   background-color: transparent;
+  color: inherit;
+  box-shadow: none;
+}
+
+toolbarview > .bottom-bar actionbar > revealer > box:backdrop {
+  background-color: transparent;
+  transition: none;
+}
+
+toolbarview > .bottom-bar actionbar > revealer > box:backdrop > * {
+  filter: none;
+  transition: none;
+}
+
+toolbarview > .top-bar.raised {
+  box-shadow: none;
+}
+
+toolbarview > .top-bar.raised.border {
+  box-shadow: none;
+}
+
+toolbarview > .bottom-bar.raised {
+  box-shadow: none;
+}
+
+toolbarview > .bottom-bar.raised.border {
+  box-shadow: none;
+}
+
+.sidebar-pane .top-bar,
+.sidebar-pane .bottom-bar,
+.sidebar-pane .top-bar:backdrop,
+.sidebar-pane .bottom-bar:backdrop,
+.content-pane .top-bar,
+.content-pane .bottom-bar,
+.content-pane .top-bar:backdrop,
+.content-pane .bottom-bar:backdrop {
+  background-color: transparent;
+  box-shadow: none;
 }
 
 floating-sheet > dimming {
@@ -7804,136 +8576,6 @@ floating-sheet > sheet.background {
   box-shadow: 0 8px 6px -5px rgba(0, 0, 0, 0.2), 0 16px 16px 2px rgba(0, 0, 0, 0.14), 0 6px 18px 5px rgba(0, 0, 0, 0.12);
   border-radius: 18px;
   outline: none;
-}
-
-themeselector,
-panelthemeselector {
-  margin: 9px;
-}
-
-themeselector checkbutton,
-panelthemeselector checkbutton {
-  padding: 0;
-  min-height: 44px;
-  min-width: 44px;
-  padding: 1px;
-  background-clip: content-box;
-  border-radius: 9999px;
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12);
-}
-
-themeselector checkbutton.follow:checked, themeselector checkbutton.light:checked, themeselector checkbutton.dark:checked,
-panelthemeselector checkbutton.follow:checked,
-panelthemeselector checkbutton.light:checked,
-panelthemeselector checkbutton.dark:checked {
-  box-shadow: inset 0 0 0 2px #66BB6A;
-}
-
-themeselector checkbutton.follow,
-panelthemeselector checkbutton.follow {
-  background-image: linear-gradient(to bottom right, #ffffff 50%, #202020 50%);
-}
-
-themeselector checkbutton.light,
-panelthemeselector checkbutton.light {
-  background-color: #ffffff;
-}
-
-themeselector checkbutton.dark,
-panelthemeselector checkbutton.dark {
-  background-color: #202020;
-}
-
-themeselector checkbutton.theme-selector radio,
-panelthemeselector checkbutton.theme-selector radio {
-  -gtk-icon-source: none;
-  border: none;
-  background: none;
-  box-shadow: none;
-  min-height: 20px;
-  min-width: 20px;
-  padding: 0;
-  margin: 0;
-}
-
-themeselector checkbutton.theme-selector radio:hover, themeselector checkbutton.theme-selector radio:active, themeselector checkbutton.theme-selector radio:checked,
-panelthemeselector checkbutton.theme-selector radio:hover,
-panelthemeselector checkbutton.theme-selector radio:active,
-panelthemeselector checkbutton.theme-selector radio:checked {
-  background-color: transparent;
-  background-image: none;
-}
-
-themeselector checkbutton.theme-selector radio:checked,
-panelthemeselector checkbutton.theme-selector radio:checked {
-  -gtk-icon-size: 20px;
-  -gtk-icon-source: -gtk-scaled(-gtk-recolor(url("assets/scalable/select-symbolic.svg")), -gtk-recolor(url("assets/scalable/select-symbolic@2.svg")));
-  color: white;
-  background-color: #66BB6A;
-}
-
-themeselector checkbutton.theme-selector radio:checked, themeselector checkbutton.theme-selector radio:checked:hover, themeselector checkbutton.theme-selector radio:checked:active,
-panelthemeselector checkbutton.theme-selector radio:checked,
-panelthemeselector checkbutton.theme-selector radio:checked:hover,
-panelthemeselector checkbutton.theme-selector radio:checked:active {
-  box-shadow: 0 2px 3px -1px rgba(0, 0, 0, 0.08), 0 1px 2px 0 rgba(0, 0, 0, 0.1);
-}
-
-themeswitcher {
-  padding: 6px;
-}
-
-themeswitcher .check {
-  min-height: 20px;
-  min-width: 20px;
-  background: none;
-  padding: 0;
-  margin: 0;
-  border-radius: 9999px;
-  color: white;
-  background-color: #66BB6A;
-}
-
-themeswitcher .check, themeswitcher .check:hover, themeswitcher .check:active {
-  box-shadow: 0 2px 3px -1px rgba(0, 0, 0, 0.08), 0 1px 2px 0 rgba(0, 0, 0, 0.1);
-}
-
-themeswitcher checkbutton {
-  padding: 0;
-  min-height: 44px;
-  min-width: 44px;
-  padding: 1px;
-  background-clip: content-box;
-  border-radius: 9999px;
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12);
-}
-
-themeswitcher checkbutton:checked {
-  box-shadow: inset 0 0 0 2px #66BB6A;
-}
-
-themeswitcher checkbutton radio, themeswitcher checkbutton radio:hover, themeswitcher checkbutton radio:active, themeswitcher checkbutton radio:checked, themeswitcher checkbutton radio:checked:hover, themeswitcher checkbutton radio:checked:active {
-  background-color: transparent;
-  border: none;
-  background: none;
-  box-shadow: none;
-  color: transparent;
-  -gtk-icon-source: none;
-  -gtk-icon-size: 0;
-}
-
-themeswitcher checkbutton.system {
-  background: linear-gradient(-45deg, #1e1e1e 50%, white 50%);
-}
-
-themeswitcher checkbutton.light {
-  color: alpha(black, 0.8);
-  background-color: white;
-}
-
-themeswitcher checkbutton.dark {
-  color: white;
-  background-color: #1e1e1e;
 }
 
 /* GTK NAMED COLORS
@@ -8004,8 +8646,16 @@ read if you used those and something break with a version upgrade you're on your
 @define-color wm_title white;
 @define-color wm_unfocused_title rgba(255, 255, 255, 0.7);
 @define-color wm_highlight rgba(255, 255, 255, 0.1);
+@define-color wm_border #090909;
 @define-color wm_bg #2C2C2C;
 @define-color wm_unfocused_bg #3C3C3C;
+@define-color wm_button_icon white;
+@define-color wm_button_close_hover_bg #fd5f51;
+@define-color wm_button_close_active_bg #fc2714;
+@define-color wm_button_max_hover_bg #38c76a;
+@define-color wm_button_max_active_bg #2b9751;
+@define-color wm_button_min_hover_bg #fdbe04;
+@define-color wm_button_min_active_bg #c29102;
 /*
 FIXME this is really an API */
 @define-color content_view_bg #2C2C2C;
@@ -8066,84 +8716,3 @@ FIXME this is really an API */
 @define-color BLACK_500 #393634;
 @define-color BLACK_700 #33302F;
 @define-color BLACK_900 #2B2928;
-@define-color blue_1 #99c1f1;
-@define-color blue_2 #62a0ea;
-@define-color blue_3 #3584e4;
-@define-color blue_4 #1c71d8;
-@define-color blue_5 #1a5fb4;
-@define-color green_1 #8ff0a4;
-@define-color green_2 #57e389;
-@define-color green_3 #33d17a;
-@define-color green_4 #2ec27e;
-@define-color green_5 #26a269;
-@define-color yellow_1 #f9f06b;
-@define-color yellow_2 #f8e45c;
-@define-color yellow_3 #f6d32d;
-@define-color yellow_4 #f5c211;
-@define-color yellow_5 #e5a50a;
-@define-color orange_1 #ffbe6f;
-@define-color orange_2 #ffa348;
-@define-color orange_3 #ff7800;
-@define-color orange_4 #e66100;
-@define-color orange_5 #c64600;
-@define-color red_1 #f66151;
-@define-color red_2 #ed333b;
-@define-color red_3 #e01b24;
-@define-color red_4 #c01c28;
-@define-color red_5 #a51d2d;
-@define-color purple_1 #dc8add;
-@define-color purple_2 #c061cb;
-@define-color purple_3 #9141ac;
-@define-color purple_4 #813d9c;
-@define-color purple_5 #613583;
-@define-color brown_1 #cdab8f;
-@define-color brown_2 #b5835a;
-@define-color brown_3 #986a44;
-@define-color brown_4 #865e3c;
-@define-color brown_5 #63452c;
-@define-color light_1 #ffffff;
-@define-color light_2 #f6f5f4;
-@define-color light_3 #deddda;
-@define-color light_4 #c0bfbc;
-@define-color light_5 #9a9996;
-@define-color dark_1 #77767b;
-@define-color dark_2 #5e5c64;
-@define-color dark_3 #3d3846;
-@define-color dark_4 #241f31;
-@define-color dark_5 #000000;
-/* GTK NAMED COLORS
-   ----------------
-   use responsibly! */
-@define-color accent_bg_color #66BB6A;
-@define-color accent_fg_color white;
-@define-color accent_color #66BB6A;
-@define-color destructive_bg_color #F44336;
-@define-color destructive_fg_color white;
-@define-color destructive_color #F44336;
-@define-color success_bg_color #81C995;
-@define-color success_fg_color rgba(0, 0, 0, 0.87);
-@define-color success_color #81C995;
-@define-color warning_bg_color #FBC02D;
-@define-color warning_fg_color rgba(0, 0, 0, 0.87);
-@define-color warning_color #FBC02D;
-@define-color error_bg_color #F44336;
-@define-color error_fg_color white;
-@define-color error_color #F44336;
-@define-color window_bg_color #212121;
-@define-color window_fg_color white;
-@define-color view_bg_color #2C2C2C;
-@define-color view_fg_color white;
-@define-color headerbar_bg_color #2C2C2C;
-@define-color headerbar_fg_color white;
-@define-color headerbar_border_color rgba(255, 255, 255, 0.12);
-@define-color headerbar_backdrop_color #3C3C3C;
-@define-color headerbar_shade_color rgba(255, 255, 255, 0.12);
-@define-color card_bg_color #2C2C2C;
-@define-color card_fg_color white;
-@define-color card_shade_color rgba(255, 255, 255, 0.12);
-@define-color dialog_bg_color #242424;
-@define-color dialog_fg_color white;
-@define-color popover_bg_color #3C3C3C;
-@define-color popover_fg_color white;
-@define-color shade_color rgba(255, 255, 255, 0.12);
-@define-color scrollbar_outline_color rgba(255, 255, 255, 0.12);

@@ -620,9 +620,17 @@ StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
   spacing: 25px;
 }
 
+.window-border {
+  border: 3px solid #F06292;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.05);
+  /* Cover rounded corners and some bad adjustment gaps */
+  box-shadow: 0 0 0 1px #F06292 inset;
+}
+
 .expo-workspaces-name-entry,
 .expo-workspaces-name-entry#selected {
-  height: 15px;
+  height: 12pt;
   border-radius: 12px;
   font-size: 9pt;
   padding: 5px 8px;
@@ -634,12 +642,9 @@ StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
 
 .expo-workspaces-name-entry:focus,
 .expo-workspaces-name-entry#selected:focus {
-  border: 1px solid #F06292;
-  background-color: #F06292;
-  color: white;
-  font-style: italic;
+  border: 2px solid #F06292;
   transition-duration: 300;
-  selection-background-color: white;
+  selection-background-color: #F06292;
   selected-color: #F06292;
 }
 
@@ -1914,11 +1919,19 @@ StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
   color: rgba(255, 255, 255, 0.6);
   border-radius: 0;
   spacing: 6px;
-  border-bottom: 2px solid transparent;
 }
 
 .grouped-window-list-item-box.top, .grouped-window-list-item-box.bottom {
+  border-bottom: 2px solid transparent;
   padding: 0 2px;
+}
+
+.grouped-window-list-item-box.left {
+  border-left: 2px solid transparent;
+}
+
+.grouped-window-list-item-box.right {
+  border-right: 2px solid transparent;
 }
 
 .grouped-window-list-item-box:hover {
@@ -2068,7 +2081,7 @@ StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
 
 .sound-player-overlay {
   width: 290px;
-  height: 80px;
+  min-height: 80px;
   padding: 12px 18px;
   spacing: 6px;
   background-color: rgba(0, 0, 0, 0.45);
@@ -2102,7 +2115,7 @@ StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
 }
 
 .sound-player-overlay StButton:insensitive {
-  opacty: 0.35;
+  opacity: 0.35;
   color: rgba(255, 255, 255, 0.5);
 }
 
@@ -2245,6 +2258,7 @@ StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
   text-shadow: none;
   transition-duration: 100ms;
   border-radius: 0;
+  text-align: center;
 }
 
 .applet-box.vertical {
